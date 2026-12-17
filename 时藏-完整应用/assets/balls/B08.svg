@@ -1,5 +1,0 @@
-<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" class="ball-art" role="img"><defs><filter id="inkGrain" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".72" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3.0" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
-  <g filter="url(#inkGrain)" fill="#2f382c"><path d="M121 51c-57 18-88 80-69 139 19 58 84 87 138 59 20-10 36-25 47-44-62 15-118-25-118-88 0-27 8-48 2-66Z"/></g>
-  <g fill="#f4edd9"><circle cx="102" cy="170" r="12"/><circle cx="137" cy="189" r="12"/><path d="M100 202c8 7 19 7 27-1" fill="none" stroke="#2f382c" stroke-width="3.2" stroke-linecap="round"/></g>
-  <g fill="#b05a42"><circle cx="87" cy="193" r="8"/><circle cx="151" cy="211" r="8"/><circle cx="213" cy="91" r="4"/><circle cx="239" cy="133" r="3"/><circle cx="190" cy="58" r="3"/></g>
-</svg>
